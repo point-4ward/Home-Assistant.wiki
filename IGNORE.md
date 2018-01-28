@@ -56,3 +56,5 @@ cat ../.ssh/id_rsa.pub
 (Go to repo, get SSH url)
 
 git remote add origin <url>
+
+<add / commit / push>
