@@ -1,15 +1,15 @@
 
-# Static IP
+### Static IP
 
 xxx.1 - Router
 xxx.2 - Hue bridge
 xxx.3 - Node-zero
 
-# DHCP pool
+### DHCP pool
 
 xxx.20 ---> lowest reservation
 
-# DHCP reservation
+### DHCP reservation
 
 xxx.244 - Wall tablet (2 of 2) *********
 xxx.245 - Wall tablet (1 of 2) *********
