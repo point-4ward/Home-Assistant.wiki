@@ -1,4 +1,17 @@
-Having logged in as pi,enter the following lines one by one in to the command prompt (being careful to include the full stop at the end of the line with he word venv in it).  These commands download the dependencies we need, set up a virtual environment on an unprivileged user so that we can run homeassistant safely, and then install homeassistant itself.  If you want to copy/paste the commands you can, 'paste' in the Putty window is a right-click on the mouse:
+Having logged in as pi, enter the following lines one by one in to the command prompt (being careful to include the full stop at the end of the line with he word venv in it).  These commands download the dependencies we need, set up a virtual environment on an unprivileged user so that we can run homeassistant safely, and then install homeassistant itself.  If you want to copy/paste the commands you can, 'paste' in the Putty window is a right-click on the mouse:
+
+[Python 3.6...]
+sudo apt-get install build-essential tk-dev libncurses5-dev libncursesw5-dev libreadline6-dev libdb5.3-dev libgdbm-dev libsqlite3-dev libssl-dev libbz2-dev libexpat1-dev liblzma-dev zlib1g-dev
+
+wget https://www.python.org/ftp/python/3.6.0/Python-3.6.0.tgz
+tar xzvf Python-3.6.0.tgz
+cd Python-3.6.0/
+./configure
+make
+sudo make install
+
+[...]
+
 ```bash
 sudo apt-get install python3 python3-venv python3-pip samba git
 sudo useradd -rm homeassistant
@@ -7,7 +20,7 @@ sudo mkdir homeassistant
 sudo chown homeassistant:homeassistant homeassistant
 sudo su -s /bin/bash homeassistant
 cd /srv/homeassistant
-python3 -m venv .
+python3.6 -m venv .
 source bin/activate
 pip3 install homeassistant
 hass
