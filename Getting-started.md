@@ -54,6 +54,8 @@ Type:
 sudo nano /etc/dhcpcd.conf
 ```
 
+ [ https://wiki.debian.org/NetworkConfiguration ]
+
 Scroll to the bottom of this file and set up a static ip address for your homeassistant instance (it will make things much easier later on)  Add the following lines beneath all the gumph that's already there:
 ```bash
 interface wlan0
