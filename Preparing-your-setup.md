@@ -18,7 +18,7 @@ On your Laptop you will need the following software:
 
 Put your USB stick in your Laptop and open Etcher.  Select the Debian ISO file you downloaded and flash it to your USB stick.  Once finished, connect your device to a network cable, keyboard and monitor, put the USB stick in and switch the power on.  Go in to your Boot options and boot from the USB stick.
 
-Using the up/down/left/right/tab/enter keys, navigate the menu and install  a minimal Debian (you can do this 'headless', but a desktop environment can make things easier later):
+Using the up/down/left/right/tab/enter keys, navigate the menu and install  a minimal Debian (you can do this 'headless', but a desktop environment can make things easier later and gives us options of using the device for other things):
 
  - - Set hostname (this can be anything you like, suggest homeassistant)
 
