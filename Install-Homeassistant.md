@@ -51,7 +51,7 @@ force directory mode = 0777
 hosts allow =
 ```
 
-In 'getting started' we named our device.  I suggested homeassistant, but if you used something else change it to match on the second line 'netbios name'.
+In 'preparing your setup' we named our device.  I suggested homeassistant, but if you used something else change it to match on the second line 'netbios name'.
 
 Now type:
 ```bash
