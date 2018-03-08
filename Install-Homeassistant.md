@@ -14,9 +14,9 @@ pip3 install homeassistant
 hass
 ```
 
-The last command runs homeassistant for the first time which sets up the instance.  This takes a few minutes.  Periodically try to connect to the web interface from the browser on your laptop by typing in the ip address of your pi with `:8123` after, for example `192.168.0.200:8123`
+The last command runs homeassistant for the first time which sets up the instance.  This takes a few minutes.  Periodically try to connect to the web interface from the browser on your laptop by typing in the ip address of your device with `:8123` after, for example `192.168.0.200:8123`
 
-Once you get the web interface, we're going to stop homeassistant so we can set up other things.  Back in your Putty terminal window press Ctrl-C to stop the program, and type `exit` to return to the pi user.
+Once you get the web interface, we're going to stop homeassistant so we can set up other things.  Back in your Putty terminal window press Ctrl-C to stop the program, and type `exit` to return to your user.
 
 Set up Samba so we can easily edit the configuration files from the laptop:
 ```bash
