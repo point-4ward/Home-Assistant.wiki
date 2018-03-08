@@ -15,5 +15,5 @@ The guide will help you to:
  - Install and set-up Mosquitto for MQTT
  - Install and set-up Samba for easy remote configuration
  - Install and set-up git for backups and sharing your configuration
- - Organise your configuration with packages
+ - Organise your configuration with packages, includes and secrets
  - Back up your configuration in case of system failure
