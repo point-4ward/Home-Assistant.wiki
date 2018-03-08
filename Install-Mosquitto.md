@@ -1,4 +1,5 @@
-To integrate MQTT in your homeassistant setup, install Mosquitto on your pi with the following steps from your pi user:
+To integrate MQTT in your homeassistant setup, install Mosquitto on your device with the following steps via SSH:
+
 ```bash
 sudo apt-get install mosquitto
 sudo update-rc.d mosquitto remove
@@ -30,4 +31,4 @@ sudo systemctl enable mosquitto.service
 sudo systemctl start mosquitto.service
 ```
 
-As you will remember from when we did this with homesasstinat, we have now set Mosquitto to start whenever the pi is booted, and then set it running in the background.
+As you will remember from when we did this with homeassistant, we have now set Mosquitto to start whenever the device is booted, and then set it running in the background.

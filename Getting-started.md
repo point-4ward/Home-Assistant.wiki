@@ -1,104 +1,81 @@
 On your Laptop you will need the following software:
 
- - Download Raspian Stretch Lite
+ - Download Debian NetInstall ISO
 
- - - https://www.raspberrypi.org/downloads/raspbian/
+ - - https://www.debian.org/distrib/
 
  - Download and install Etcher
 
  - - https://etcher.io/
 
- - Download and install Notepad++
+ - Download and install Atom
 
- - - https://notepad-plus-plus.org/download/v7.5.4.html
+ - - https://atom.io/
 
  - Download and install Putty
 
  - - https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html
 
-Put your sd card in your computer and open Etcher.  Select the Raspian Stretch file you downloaded and flash it to your sd card.  Once finished, connect your pi to a network cable, keyboard and monitor, put the sd card in and switch the power on.  After the initial flurry of text you will be greeted with a login prompt.
+Put your USB stick in your Laptop and open Etcher.  Select the Debian ISO file you downloaded and flash it to your USB stick.  Once finished, connect your device to a network cable, keyboard and monitor, put the USB stick in and switch the power on.  Go in to your Boot options and boot from the USB stick.
 
-Username is **pi**
-Password is **raspberry**
+Using the up/down/left/right/tab/enter keys, navigate the menu and install  a minimal Debian (you can do this 'headless', but a desktop environment can make things easier later):
 
-Type the following command to update the OS:
-```bash
-sudo apt-get update && sudo apt-get upgrade -y
-```
-
-Then type the following to configure your Pi:
-```bash
-sudo raspi-config
-```
-
-Using the up/down/left/right/tab/enter keys, navigate the menu to change the following options:
-
- - Change user password
-
- - Network options
  - - Set hostname (this can be anything you like, suggest homeassistant)
 
- - Interfacing options
-   - - SSH, enable the server 
- 
- - Localization options
-   - - Timezone, select yours from the list
-   - - Keyboard layout, set to your local variation from the lists
-   
-Finish
+ - - Guided Partitioning, All files in one partition
 
-It will ask "Would you like to reboot now" - select no
+ - - At software selection, select Debian Desktop Environment, XFCE, SSH server and Standard System Utilities.
+      (if running headless, just the latter 2)
+
+After installing you will have a root account and a named account that you set up.  Log in as your named account.  In a terminal set up Sudo and your SSH access:
 
 Type:
 ```bash
-sudo nano /etc/dhcpcd.conf
+su root
+
+apt-get install sudo
+
+usermod -aG sudo [user]
+
+exit
+
+sudo nano /etc/ssh/sshd_config
 ```
 
- [ https://wiki.debian.org/NetworkConfiguration ]
+Scroll to the line "PermitRootLogin" - change the option to "No" and uncomment the line
 
-Scroll to the bottom of this file and set up a static ip address for your homeassistant instance (it will make things much easier later on)  Add the following lines beneath all the gumph that's already there:
-```bash
-interface wlan0
+Now we can set a static IP address.  If you installed a desktop environment select "Network Settings" from the menu and set them up.
 
-static ip_address=192.168.0.200/24  
-static routers=192.168.0.1      
-static domain_name_servers=192.168.0.1
+[ONLY IF RUNNING HEADLESS - edit /etc/dhcpcd.conf and set up the file according to these instructions -[ https://wiki.debian.org/NetworkConfiguration ] ]
+
+Install Python 3.6.4, samba and git:
+```
+sudo apt-get install build-essential tk-dev libncurses5-dev libncursesw5-dev libreadline6-dev libdb5.3-dev libgdbm-dev libsqlite3-dev libssl-dev libbz2-dev libexpat1-dev liblzma-dev zlib1g-dev samba git
+
+wget https://www.python.org/ftp/python/3.6.4/Python-3.6.4.tgz
+tar xzvf Python-3.6.4.tgz
+cd Python-3.6.4/
+./configure
+make
+sudo make install
 ```
 
-(The bottom two lines should be your router's ip address, the ip_address line should be on the same subnet (the first three numbers should match the router).
 
-Press Ctrl-X , press Y to save, press enter to confirm.
-
-reboot the pi:
+If you're going to be using a Zwave adapter, you also need to do the following:
 ```bash
-sudo reboot
-```
-
-You can now disconnect the monitor and keyboard from the pi, we will connect using SSH in the future.  To connect, open Putty on your laptop and type in the static ip address you set above and hit enter.  Then log in with username pi, and the password you set earlier.
-
-If you're going to be using a Razberry board for zwave, you need to do the following:
-```bash
-sudo nano /boot/config.txt
-```
-and add the lines
-```bash
-core_freq=250
-dtoverlay=pi3-disable-bt
-```
-to the file, save and exit (Ctrl-X, Y, enter), then
-```bash
-sudo systemctl disable serial-getty@ttyAMA0.service
 sudo apt-get install libudev-dev
-sudo usermod -a -G dialout homeassistant
 ```
 
-If using bluetooth for device tracking, also do the following:
+If using bluetooth for device tracking, also need to do the following:
 ```bash
 sudo apt-get install bluetooth blueman bluez python-gobject python-gobject-2
 ```
 
-Now we'll...
+reboot the device:
 ```bash
 sudo reboot
 ```
-...the pi one more time to ensure that everything is correctly loaded ready to install homeassistant.
+
+You can now disconnect the monitor and keyboard from the device, we will connect using SSH in the future.  To connect, open Putty on your laptop and type in the static ip address you set above and hit enter.  Then log in with the username and password you set earlier.
+
+Your base system is now ready to install Homeassistant.
