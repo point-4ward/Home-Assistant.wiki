@@ -29,7 +29,7 @@ sudo pip install docker-compose
 
 (enter USER_PASSWORD)
 
-(Wait a few moments for docker-compose and it's dependenceies to install)
+(Wait a few moments for docker-compose and it's dependencies to install)
 
 Give USER read/write access to the /opt folder where we will keep our configurations...
 
