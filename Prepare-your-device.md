@@ -62,17 +62,19 @@ enter ROOT_PASSWORD
 
 Now type in the following commands...
 
+```
 apt-get update && apt-get upgrade -y
-
 apt-get install -y sudo curl python-pip python-gobject python-gobject-2 git zip bluetooth blueman bluez
+```
 
 (if you're not planning to use bluetooth you can take the last 3 off the end)
 
 (wait a few moments whilst the packages install)
 
+```
 usermod -aG sudo USER
-
 exit
+```
 
 You should now be back to the login screen.  From this point on we will use your 'priveleged user' (USER).  We will configure SSH and a static IP. ...
 
@@ -81,7 +83,9 @@ At login enter USER
 
 enter USER_PASSWORD
 
+```
 sudo nano /etc/ssh/sshd_config
+```
 
 enter USER_PASSWORD
 
@@ -89,37 +93,51 @@ Scroll to the line "PermitRootLogin"
 
 remove the # from the start of the line and change it to `PermitRootLogin no`
 
-ctrl+O - enter -  ctrl+X
+Save&Exit
 
+```
 ip a
+```
 
 note name of interface (enp4s0 / eth0 / etc) and jot it down under NETWORK_DEVICE
 
+```
 sudo nano /etc/network/interfaces
+```
 
-find line = iface NETWORK_DEVICE inet dhcp
+find the line
+
+```
+iface NETWORK_DEVICE inet dhcp
+```
 
 change to...
 
-    iface NETWORK_DEVICE inet static
-        address DEVICE_IP
-        netmask 255.255.255.0
-        gateway ROUTER_IP
+```
+iface NETWORK_DEVICE inet static
+    address DEVICE_IP
+    netmask 255.255.255.0
+    gateway ROUTER_IP
+```
 
 Save&Exit
 
+```
 sudo reboot
+```
 
 At login enter USER
 
 enter USER_PASSWORD
 
+```
 ip a
+```
 
 check that the ip address for NETWORK_DEVICE matches DEVICE_IP
 
+```
 exit
-
-
+```
 
 You can now disconnect monitor and keyboard.  You should now  rarely ever need to actually plug a keyboard in to the device as we will configure it from our laptop.
