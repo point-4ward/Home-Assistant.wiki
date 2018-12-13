@@ -1,0 +1,7 @@
+The repo contains my actual running instance as it is now.  I have exposed all of the non-sensitive configuration files that I can (and more will be coming when I've worked out how to sanitise them!), and if you had exactly the same IOT things in your house as I have in mine, on the same IP addresses, you could basically clone my repo to your device, issue a few commands and everything would just work!
+
+Of course, everybody has different hardware and requirements, but the idea is that you can look in the repo and see how everything ties together.  You can use the packages in the Homeassistant folder to inspire your home automations, and just as importantly you should look at the .gitignore files to see what items you are not seeing in each folder hierachy.
+
+As you go through these guides you will work mostly in the /opt/docker folder of your device.  The repo is a sanitised copy of my /opt/docker folder.
+
+/opt/docker/homeassistant contains the real magic - I use a package based configuration so my configuration.yaml is very short and simply contains the base information and a reference to the packages, then in /opt/docker/homeassistant packages I define logical groups of homeassistant components to manage my automations. **More about this coming soon**
