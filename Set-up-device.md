@@ -24,8 +24,10 @@ SSH in via putty and login as USER with USER_PASSWORD
 Install docker-compose...
 
 ```
-sudo pip install docker-compose (enter USER_PASSWORD)
+sudo pip install docker-compose
 ```
+
+(enter USER_PASSWORD)
 
 (Wait a few moments for docker-compose and it's dependenceies to install)
 
