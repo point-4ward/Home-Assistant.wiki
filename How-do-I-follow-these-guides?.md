@@ -15,7 +15,7 @@ The following conventions are used throughout:
 
 **Laptop** - This is the computer that you are using to remotely configure your Home Automation hub, access web pages for instructions and resources etc.  When the guide says 'on your laptop...' this means on the laptop itself, not via SSH to the 'Device'.
 
-**CAPITALS** - these are things that need replacing with your own personal information, for example if your password for a service called fox was qwerty123 and you see the command sudo ./script.sh FOX_PASSWORD then what you would actually type in is sudo ./script.sh qwerty123
+**CAPITALS** - these are things that need replacing with your own personal information, for example if your password for a service called fox was qwerty123 and you see the command `sudo ./script.sh FOX_PASSWORD` then what you would actually type in is `sudo ./script.sh qwerty123`
 
 **Save&Exit** - when editing a file in the command line on your Device these guides use the Nano text editor.  After editing you will Save and Exit the file to move on to the next step.  The steps to do this are:
 
