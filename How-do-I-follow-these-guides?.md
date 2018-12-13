@@ -19,8 +19,8 @@ The following conventions are used throughout:
 
 **Save&Exit** - when editing a file in the command line on your Device these guides use the Nano text editor.  After editing you will Save and Exit the file to move on to the next step.  The steps to do this are:
 
-1 - Hold down Ctrl and press O
-2 - Press Enter and make sure the feedback says 'written X lines'
-3 - Hold down Ctrl and press X
+ - 1 - Hold down Ctrl and press O
+ - 2 - Press Enter and make sure the feedback says 'written X lines'
+ - 3 - Hold down Ctrl and press X
 
 This is abbreviated to Save&Exit in the guide to avoid repetition
