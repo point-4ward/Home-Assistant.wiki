@@ -31,3 +31,5 @@
 [Configure remote monitoring](https://github.com/mf-social/Home-Assistant/wiki/Configure-remote-monitoring)
 
 [Configure version control](https://github.com/mf-social/Home-Assistant/wiki/Configure-version-control)
+
+[What Next?](https://github.com/mf-social/Home-Assistant/wiki/What-next)
