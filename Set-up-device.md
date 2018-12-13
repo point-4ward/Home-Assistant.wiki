@@ -6,8 +6,9 @@ enter USER_PASSWORD
 
 ```
 curl -fsSL get.docker.com -o get-docker.sh
-sudo sh get-docker.sh (enter USER_PASSWORD)
+sudo sh get-docker.sh
 ```
+(enter USER_PASSWORD)
 
 (wait a few moments for docker to install)
 
