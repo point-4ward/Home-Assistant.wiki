@@ -16,7 +16,7 @@
 
 [Configure Background containers](https://github.com/mf-social/Home-Assistant/wiki/Configure-background-containers)
 
-[Configure Homeassistant and Portainer containers](https://github.com/mf-social/Home-Assistant/wiki/Configure-Homeassistant-and-Portainer-containers)
+[Configure Homeassistant and Portainer containers](https://github.com/mf-social/Home-Assistant/wiki/Configure-Homeassistant-and-Portainer)
 
 [Configure secure external access](https://github.com/mf-social/Home-Assistant/wiki/Configure-secure-external-access)
 
