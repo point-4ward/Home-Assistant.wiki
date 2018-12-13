@@ -1,4 +1,4 @@
-# If I follow these guides, what will I get?
+### If I follow these guides, what will I get?
 
 You will get a docker installation with containers for:
 
@@ -20,14 +20,14 @@ The latter is advantageous because if you have a problem with your configuration
 You can then go on to add further docker containers and scripts/applications on the host to your heart's content to enhance your Home Automation system.
 
 
-# Why not use Hassio?
+### Why not use Hassio?
 
 Hassio is designed as a self contained unit.  Its add-ons are docker containers that only interface with hassio.  In my opinion this is restrictive and you cannot personalise it enough to your own requirements.  If you want to integrate something new with Hassio, you either have to write your own add-on, or wait for someone else to write one.  With this system you can simply find a 'normal' docker container with the service you require, or run the service on the host.
 
 On top of that, if Hassio 'breaks' it can be very difficult to get in to the system and fix any problems.  With this system you can access every part of your system and fix things a lot easier.
 
 
-# Why do it like this over the other methods?
+### Why do it like this over the other methods?
 
 This method gives you a lot of flexibility for managing your Home Automation system, but it is all personal choice.  The main advantage of docker containers is that you do not have to worry about dependencies which makes your system less likely to fail due to different services using different dependencies.
 
