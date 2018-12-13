@@ -1,5 +1,5 @@
 
-#Welcome to mf_social's advanced home automation wiki!
+# Welcome to mf_social's advanced home automation wiki!
 
 **Please note that this Wiki is currently a Work-In-Progress, so some things might be incomplete or not quite work as described - I'm getting there though, bear with me!**
 
