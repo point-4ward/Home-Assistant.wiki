@@ -12,7 +12,7 @@
 
 [Prepare your device](https://github.com/mf-social/Home-Assistant/wiki/Prepare-your-device)
 
-[Setup Device](https://github.com/mf-social/Home-Assistant/wiki/Setup-device)
+[Setup Device](https://github.com/mf-social/Home-Assistant/wiki/Set-up-device)
 
 [Configure Background containers](https://github.com/mf-social/Home-Assistant/wiki/Configure-background-containers)
 
