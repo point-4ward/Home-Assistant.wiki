@@ -7,11 +7,11 @@ git init
 git config --global user.email "EMAIL"
 git config --global user.name "YOUR NAME"
 cd
-ssh-keygen -t rsa -b 4096 -C "marcforth.social@gmail.com"
+ssh-keygen -t rsa -b 4096 -C "EMAIL"
 ```
 
 Then at:
- - `Enter file in which to save the key (/home/x/.ssh/id_rsa):` press enter
+ - `Enter file in which to save the key (/home/USER/.ssh/id_rsa):` press enter
  - `Enter passphrase (empty for no passphrase):` press enter
  - `Enter same passphrase again:` press enter
 
