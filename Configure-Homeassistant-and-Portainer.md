@@ -1,4 +1,4 @@
-If you already have a complete homeassistant configuration, copy it in to /opt/docker/homeasistant, and remove any configuration related to duckdns, letsencrypt and ssl.
+If you already have a complete homeassistant configuration, copy it in to /opt/docker/homeasistant, and remove any configuration related to mqtt, database, tts, duckdns, letsencrypt and ssl.
 
 **Config snippets to come here!!**
 
@@ -26,7 +26,7 @@ Start the portainer container....
 docker-compose up -d portainer
 ```
 
-Check the Portainer interface is reachable by visiting `http://DEVICE_IP:9000` from yout **laptop**'s browser.
+Check the Portainer interface is reachable by visiting `http://DEVICE_IP:9000` from your **laptop**'s browser.
 
 On the Portainer interface:
 
