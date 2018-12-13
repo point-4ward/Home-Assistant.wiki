@@ -11,13 +11,13 @@ If something doesn't work:
 
 The following conventions are used throughout:
 
-Device - this is the always-on computer that will be your Home Automation hub.  Probably a thin client, Intel NUC or similar - usually run 'headless'.  When a step says 'on your device...' this can be done via SSH if needed.
+**Device** - this is the always-on computer that will be your Home Automation hub.  Probably a thin client, Intel NUC or similar - usually run 'headless'.  When a step says 'on your device...' this can be done via SSH if needed.
 
-Laptop - This is the computer that you are using to remotely configure your Home Automation hub, access web pages for instructions and resources etc.  When the guide says 'on your laptop...' this means on the laptop itself, not via SSH to the 'Device'.
+**Laptop** - This is the computer that you are using to remotely configure your Home Automation hub, access web pages for instructions and resources etc.  When the guide says 'on your laptop...' this means on the laptop itself, not via SSH to the 'Device'.
 
-CAPITALS - these are things that need replacing with your own personal information, for example if your password for a service called fox was qwerty123 and you see the command sudo ./script.sh FOX_PASSWORD then what you would actually type in is sudo ./script.sh qwerty123
+**CAPITALS** - these are things that need replacing with your own personal information, for example if your password for a service called fox was qwerty123 and you see the command sudo ./script.sh FOX_PASSWORD then what you would actually type in is sudo ./script.sh qwerty123
 
-Save&Exit - when editing a file in the command line on your Device these guides use the Nano text editor.  After editing you will Save and Exit the file to move on to the next step.  The steps to do this are:
+**Save&Exit** - when editing a file in the command line on your Device these guides use the Nano text editor.  After editing you will Save and Exit the file to move on to the next step.  The steps to do this are:
 
 1 - Hold down Ctrl and press O
 2 - Press Enter and make sure the feedback says 'written X lines'
