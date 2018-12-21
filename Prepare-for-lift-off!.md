@@ -6,7 +6,7 @@ On **Laptop** -
 
  - Download and install Atom... https://atom.io/
 
- - Download and install Etcher...  https://www.techspot.com/downloads/6931-etcher.html
+ - Download and install Etcher...  https://www.balena.io/etcher/
 
  - Download the latest Debian netinstall image... https://www.debian.org/distrib/netinst
 
